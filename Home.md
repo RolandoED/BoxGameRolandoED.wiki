@@ -1,1 +1,9 @@
-Welcome to the BoxGame wiki!
+---
+
+#Documentación de el Proyecto
+
+*  Diagrama de Clases.
+
+[Ir a diagrama de clases](https://github.com/RolandoED/BoxGameRolandoED/wiki/Diagrama-de-Clases-y-Objetos)
+
+* Descripcion de variables se pueden encontrar en el código de cada form/clase.
